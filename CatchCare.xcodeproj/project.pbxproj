@@ -6,8 +6,37 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		D70A2EB72EBF69B400FBE3B8 /* CatchCareWatch Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = D70A2EAD2EBF69B200FBE3B8 /* CatchCareWatch Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D70A2EB52EBF69B400FBE3B8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D70A2E932EBF696C00FBE3B8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D70A2EAC2EBF69B200FBE3B8;
+			remoteInfo = "CatchCareWatch Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D70A2EBB2EBF69B400FBE3B8 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				D70A2EB72EBF69B400FBE3B8 /* CatchCareWatch Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		D70A2E9B2EBF696D00FBE3B8 /* CatchCare.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CatchCare.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D70A2EAD2EBF69B200FBE3B8 /* CatchCareWatch Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "CatchCareWatch Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -16,10 +45,22 @@
 			path = CatchCare;
 			sourceTree = "<group>";
 		};
+		D70A2EAE2EBF69B200FBE3B8 /* CatchCareWatch Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "CatchCareWatch Watch App";
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		D70A2E982EBF696D00FBE3B8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70A2EAA2EBF69B200FBE3B8 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +74,7 @@
 			isa = PBXGroup;
 			children = (
 				D70A2E9D2EBF696D00FBE3B8 /* CatchCare */,
+				D70A2EAE2EBF69B200FBE3B8 /* CatchCareWatch Watch App */,
 				D70A2E9C2EBF696D00FBE3B8 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +83,7 @@
 			isa = PBXGroup;
 			children = (
 				D70A2E9B2EBF696D00FBE3B8 /* CatchCare.app */,
+				D70A2EAD2EBF69B200FBE3B8 /* CatchCareWatch Watch App.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -55,10 +98,12 @@
 				D70A2E972EBF696D00FBE3B8 /* Sources */,
 				D70A2E982EBF696D00FBE3B8 /* Frameworks */,
 				D70A2E992EBF696D00FBE3B8 /* Resources */,
+				D70A2EBB2EBF69B400FBE3B8 /* Embed Watch Content */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				D70A2EB62EBF69B400FBE3B8 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				D70A2E9D2EBF696D00FBE3B8 /* CatchCare */,
@@ -68,6 +113,28 @@
 			);
 			productName = CatchCare;
 			productReference = D70A2E9B2EBF696D00FBE3B8 /* CatchCare.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D70A2EAC2EBF69B200FBE3B8 /* CatchCareWatch Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D70A2EB82EBF69B400FBE3B8 /* Build configuration list for PBXNativeTarget "CatchCareWatch Watch App" */;
+			buildPhases = (
+				D70A2EA92EBF69B200FBE3B8 /* Sources */,
+				D70A2EAA2EBF69B200FBE3B8 /* Frameworks */,
+				D70A2EAB2EBF69B200FBE3B8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D70A2EAE2EBF69B200FBE3B8 /* CatchCareWatch Watch App */,
+			);
+			name = "CatchCareWatch Watch App";
+			packageProductDependencies = (
+			);
+			productName = "CatchCareWatch Watch App";
+			productReference = D70A2EAD2EBF69B200FBE3B8 /* CatchCareWatch Watch App.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -81,6 +148,9 @@
 				LastUpgradeCheck = 2610;
 				TargetAttributes = {
 					D70A2E9A2EBF696D00FBE3B8 = {
+						CreatedOnToolsVersion = 26.1;
+					};
+					D70A2EAC2EBF69B200FBE3B8 = {
 						CreatedOnToolsVersion = 26.1;
 					};
 				};
@@ -100,12 +170,20 @@
 			projectRoot = "";
 			targets = (
 				D70A2E9A2EBF696D00FBE3B8 /* CatchCare */,
+				D70A2EAC2EBF69B200FBE3B8 /* CatchCareWatch Watch App */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		D70A2E992EBF696D00FBE3B8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70A2EAB2EBF69B200FBE3B8 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +200,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		D70A2EA92EBF69B200FBE3B8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D70A2EB62EBF69B400FBE3B8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D70A2EAC2EBF69B200FBE3B8 /* CatchCareWatch Watch App */;
+			targetProxy = D70A2EB52EBF69B400FBE3B8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		D70A2EA42EBF696D00FBE3B8 /* Debug */ = {
@@ -306,6 +399,70 @@
 			};
 			name = Release;
 		};
+		D70A2EB92EBF69B400FBE3B8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = CatchCareWatch;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.example.CatchCare;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.CatchCare.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.1;
+			};
+			name = Debug;
+		};
+		D70A2EBA2EBF69B400FBE3B8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = CatchCareWatch;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.example.CatchCare;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.CatchCare.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.1;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -323,6 +480,15 @@
 			buildConfigurations = (
 				D70A2EA72EBF696D00FBE3B8 /* Debug */,
 				D70A2EA82EBF696D00FBE3B8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D70A2EB82EBF69B400FBE3B8 /* Build configuration list for PBXNativeTarget "CatchCareWatch Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D70A2EB92EBF69B400FBE3B8 /* Debug */,
+				D70A2EBA2EBF69B400FBE3B8 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
