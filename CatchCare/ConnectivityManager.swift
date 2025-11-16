@@ -4,7 +4,6 @@ import WatchConnectivity
 import SwiftUI
 import Combine
 
-/// iPhone ↔ Watch 통신 담당 매니저 (iOS 쪽)
 final class ConnectivityManager: NSObject, ObservableObject {
     static let shared = ConnectivityManager()
 
@@ -17,7 +16,7 @@ final class ConnectivityManager: NSObject, ObservableObject {
 
     private func activateSession() {
         guard WCSession.isSupported() else {
-            print("📱 [iPhone] WCSession is not supported")
+            print(" [iPhone] WCSession is not supported")
             return
         }
         let session = WCSession.default
@@ -26,12 +25,12 @@ final class ConnectivityManager: NSObject, ObservableObject {
         print("📱 [iPhone] WCSession activate 호출")
     }
 
-    /// 워치로 텍스트 전송
+
     func sendToWatch(text: String) {
         let session = WCSession.default
         let payload: [String: Any] = ["text": text]
 
-        print("📱 [iPhone] isPaired=\(session.isPaired), isWatchAppInstalled=\(session.isWatchAppInstalled), isReachable=\(session.isReachable)")
+        print("[iPhone] isPaired=\(session.isPaired), isWatchAppInstalled=\(session.isWatchAppInstalled), isReachable=\(session.isReachable)")
 
         if session.isReachable {
             session.sendMessage(payload, replyHandler: nil) { error in

@@ -1,16 +1,24 @@
 import SwiftUI
+import FirebaseCore
 
 @main
 struct CatchCareApp: App {
 
+    @StateObject private var authViewModel = AuthViewModel()
+
     init() {
-        // 앱이 시작될 때 바로 세션 활성화
-        _ = ConnectivityManager.shared
+        FirebaseApp.configure()
     }
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            if authViewModel.isLoggedIn {
+                MainView()
+                    .environmentObject(authViewModel)
+            } else {
+                LoginView()
+                    .environmentObject(authViewModel)
+            }
         }
     }
 }
